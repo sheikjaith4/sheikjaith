@@ -1,0 +1,6 @@
+- [x] Create `studio_ai.py` backend NLP and query engine
+- [x] Add `/studio-ai` and `/studio-ai/chat` routes to `app.py`
+- [x] Create chat template `templates/studio_ai.html`
+- [x] Update navigation in `templates/base.html`
+- [x] Add chatbot CSS to `static/css/style.css`
+- [x] Verify chatbot functionalities manually
